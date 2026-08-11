@@ -1,0 +1,20 @@
+# Личные данные и результаты прогонов
+harvest*.json
+screen*.json
+to_screen.json
+*.out
+*.err
+
+# Реальные файлы с письмами (личные данные) - в репозиторий не кладём
+batch*.py
+!examples/batch_example.py
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
