@@ -10,7 +10,7 @@ apply_runner.py читает из такого файла переменную B
   letter - текст сопроводительного письма под конкретную вакансию
 
 Скопируйте этот файл, впишите свои вакансии и письма, затем запустите:
-  python3 apply_runner.py examples/batch_example.py
+  python3 apply_runner.py batch_example.py
 """
 
 SIGN = """

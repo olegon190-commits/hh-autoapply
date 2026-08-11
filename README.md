@@ -67,7 +67,7 @@ python3 hh_pipeline.py harvest "копирайтер|редактор|конте
 python3 hh_pipeline.py screen "https://hh.ru/vacancy/111|https://hh.ru/vacancy/222" > screen.json
 ```
 
-Отклики. Подготовьте файл с письмами по образцу `examples/batch_example.py`, затем:
+Отклики. Подготовьте файл с письмами по образцу `batch_example.py`, затем:
 
 ```bash
 python3 apply_runner.py my_batch.py
@@ -81,7 +81,7 @@ python3 apply_runner.py my_batch.py 111,222
 cdp_hh.py       — минимальный драйвер CDP поверх порта 9222 (WebSocket)
 hh_pipeline.py  — harvest / screen / apply как отдельные команды
 apply_runner.py — прогон пачки вакансий с паузами и проверкой результата
-examples/       — образец файла с данными для откликов
+batch_example.py — образец файла с данными для откликов
 ARCHITECTURE.md — устройство и поток данных
 ```
 

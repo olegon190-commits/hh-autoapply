@@ -7,7 +7,7 @@ to_screen.json
 
 # Реальные файлы с письмами (личные данные) - в репозиторий не кладём
 batch*.py
-!examples/batch_example.py
+!batch_example.py
 
 # Python
 __pycache__/
